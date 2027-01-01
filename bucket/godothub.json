@@ -1,12 +1,12 @@
 {
-    "version": "1.6.8",
+    "version": "1.7.0",
     "description": "The Ultimate Project Manager for Godot Engine.",
     "homepage": "https://ryko.is-a.dev/godothub",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Rykode/GodotHub/releases/download/v1.6.8/GodotHub-1.6.8-windows-x64-portable.zip",
-            "hash": "f8abe38bec2fe7fdecff6681672653af61f282b6f1512ff472403f38e8902db8"
+            "url": "https://github.com/Rykode/GodotHub/releases/download/v1.7.0/GodotHub-1.7.0-windows-x64-portable.zip",
+            "hash": "c972107df81c8de61110458efbbb2e3764553fdf30b39cda20bf7c5f94ef727a"
         }
     },
     "bin": "godothub.exe",
