@@ -1,16 +1,16 @@
 {
-    "version": "9.4.0",
+    "version": "9.5.0",
     "description": "A command-line application that will automatically synchronize recommended settings from the TRaSH guides to your Sonarr/Radarr instances.",
     "homepage": "https://recyclarr.dev/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.4.0/recyclarr-win-x64.zip",
-            "hash": "6a7adaf3ecdd10e1bd06a4a523417ed7197175b0feb51bd4a78d5ab8ed7661cc"
+            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.5.0/recyclarr-win-x64.zip",
+            "hash": "a08d4140a6caa58f8636f45c4a49977568e5675ab3473ea5210cbb8bb2d0c026"
         },
         "arm64": {
-            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.4.0/recyclarr-win-arm64.zip",
-            "hash": "38cbd9acdebe136dfcc2e273942fd60131069c25b92715b941f056c55f64073c"
+            "url": "https://github.com/recyclarr/recyclarr/releases/download/v9.5.0/recyclarr-win-arm64.zip",
+            "hash": "f861365efc421355bc8217b76d3544496f9afa3eff398af9ae82a5d562ab197d"
         }
     },
     "bin": "recyclarr.exe",
